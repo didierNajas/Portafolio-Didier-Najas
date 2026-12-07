@@ -1,0 +1,61 @@
+<header class="site-header">
+  <nav class="navbar navbar-expand-xl" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand brand-lockup" href="pages/dashboard.html" aria-label="Didier Najas, inicio">
+        <span class="brand-mark">DN<span>.</span></span>
+        <span class="brand-copy"><strong>Didier Najas</strong><small>SOFTWARE DEVELOPER</small></span>
+      </a>
+      <div class="navbar-quick-actions">
+        <button class="cart-drawer-trigger" type="button" data-cart-drawer-open aria-controls="cartDrawer" aria-haspopup="dialog" aria-expanded="false" aria-label="Abrir carrito" title="Abrir carrito">
+          <span class="cart-hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="cart-trigger-label">Carrito</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html#sobre-mi">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tecnologias">Tecnologías</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/catalog.html">Soluciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="https://didiernajas.github.io/blog_Didier_Najas/pages/family.html" target="_blank" rel="noopener noreferrer">Blog ↗</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="img/cv_didier_najas.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a></li>
+          <li class="nav-item nav-control-item">
+            <button class="language-toggle" type="button" data-language-toggle aria-label="Cambiar idioma a inglés" title="Cambiar idioma a inglés" aria-pressed="false">EN</button>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar a tema claro" title="Cambiar tema"><span data-theme-icon aria-hidden="true">☼</span></button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<dialog class="cart-drawer" id="cartDrawer" data-cart-drawer aria-labelledby="cartDrawerTitle" aria-modal="true">
+  <div class="cart-drawer-panel">
+    <header class="cart-drawer-header">
+      <div>
+        <p class="eyebrow">SOLICITUD <span>/</span> CARRITO</p>
+        <h2 id="cartDrawerTitle">Tu carrito<span class="heading-period">.</span></h2>
+        <p data-cart-drawer-count>Servicios seleccionados</p>
+      </div>
+      <button class="cart-drawer-close" type="button" data-cart-drawer-close aria-label="Cerrar carrito" title="Cerrar carrito">×</button>
+    </header>
+    <p class="cart-drawer-status" data-cart-drawer-status role="status" aria-live="polite"></p>
+    <div class="cart-drawer-items" data-cart-drawer-items aria-live="polite">
+      <p class="load-message">Abre el carrito para ver tu selección.</p>
+    </div>
+    <footer class="cart-drawer-footer" data-cart-drawer-summary hidden>
+      <div class="cart-drawer-total">
+        <span>Subtotal configurado</span>
+        <strong data-cart-drawer-total>Consultar precio</strong>
+      </div>
+      <p>No se realizan pagos desde este sitio. El valor se define en una cotización.</p>
+      <button class="text-button danger-text cart-drawer-empty" type="button" data-cart-drawer-empty>Vaciar carrito</button>
+      <a class="button button-primary cart-drawer-checkout" href="pages/cart.html">Ver carrito y cotización <span aria-hidden="true">→</span></a>
+      <a class="cart-drawer-catalog" href="pages/catalog.html">Explorar catálogo</a>
+    </footer>
+  </div>
+</dialog>
