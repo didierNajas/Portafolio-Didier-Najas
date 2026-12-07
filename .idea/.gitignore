@@ -1,10 +1,10 @@
-# Default ignored files
+# Archivos locales de IntelliJ IDEA
 /shelf/
 /workspace.xml
-# Editor-based HTTP Client requests
+# Solicitudes HTTP guardadas por el editor
 /httpRequests/
-# Ignored default folder with query files
+# Consultas locales del editor
 /queries/
-# Datasource local storage ignored files
+# Conexiones locales a bases de datos
 /dataSources/
 /dataSources.local.xml
