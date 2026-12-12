@@ -1,2 +1,12 @@
 .aider*
 .kilocodeignore
+
+# Local backups and generated database files
+/_unused_backup/
+/backend/datos/tienda.mv.db
+
+# Operating-system and local dependency artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
