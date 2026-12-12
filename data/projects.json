@@ -12,7 +12,7 @@
     "features": ["Experiencia de catálogo", "Login", "Módulo administrativo", "Quiénes somos", "Contacto"],
     "featuresEn": ["Catalog experience", "Login", "Administration module", "About Us", "Contact"],
     "technologies": ["Java", "Spring Boot", "HTML5", "CSS3", "JavaScript", "Bootstrap", "MySQL", "React"],
-    "image": "imagesPruebasProyectos/pruebaHistoriasCafe.png",
+    "image": "assets/img/projects/pruebaHistoriasCafe.png",
     "alt": "Captura del proyecto e-commerce Historias de Café",
     "altEn": "Screenshot of the Historias de Café e-commerce project",
     "links": [
@@ -34,7 +34,7 @@
     "features": ["API REST", "Persistencia con Spring Data JPA", "Gestión de productos y usuarios"],
     "featuresEn": ["REST API", "Spring Data JPA persistence", "Product and user management"],
     "technologies": ["Java", "Spring Boot", "Spring Data JPA", "MySQL", "JUnit", "Mockito"],
-    "image": "imagesPruebasProyectos/pruebaEcommerceBackend.png",
+    "image": "assets/img/projects/pruebaEcommerceBackend.png",
     "alt": "Evidencia del backend e-commerce de Historias de Café",
     "altEn": "Evidence of the Historias de Café e-commerce backend",
     "links": [{"label": "Repositorio", "url": "https://github.com/HistoriasDeCafe/e_commerce_historias_de_cafe_backend.git"}]
@@ -52,7 +52,7 @@
     "features": ["Registro e inicio de sesión", "Perfil autenticado", "Tokens JWT", "Contraseñas cifradas"],
     "featuresEn": ["Registration and sign-in", "Authenticated profile", "JWT tokens", "Encrypted passwords"],
     "technologies": ["Java", "Spring Boot", "Spring Security", "JWT", "APIs REST", "MySQL"],
-    "image": "imagesPruebasProyectos/evidenciaVeterinariaBackend.png",
+    "image": "assets/img/projects/evidenciaVeterinariaBackend.png",
     "alt": "Documentación del backend de gestión veterinaria",
     "altEn": "Documentation for the veterinary management backend",
     "links": [
@@ -73,7 +73,7 @@
     "features": ["Gestión administrativa de pasajeros, vuelos y reservas", "Persistencia SQL", "Integración con frontend"],
     "featuresEn": ["Administrative management of passengers, flights, and bookings", "SQL persistence", "Frontend integration"],
     "technologies": ["Java", "Spring Boot", "Spring Data JPA", "SQL", "HTML5", "CSS3", "JavaScript"],
-    "image": "imagesPruebasProyectos/EvidenciaAerolineaBackend.png",
+    "image": "assets/img/projects/EvidenciaAerolineaBackend.png",
     "alt": "Captura del proyecto de gestión de vuelos",
     "altEn": "Screenshot of the flight management project",
     "links": [
@@ -94,7 +94,7 @@
     "features": ["JUnit 5", "Mockito", "Pruebas aisladas"],
     "featuresEn": ["JUnit 5", "Mockito", "Isolated tests"],
     "technologies": ["Java", "JUnit", "Mockito"],
-    "image": "imagesPruebasProyectos/evidenciaPruebasUnitarias.png",
+    "image": "assets/img/projects/evidenciaPruebasUnitarias.png",
     "alt": "Evidencia de pruebas unitarias",
     "altEn": "Unit testing evidence",
     "links": [{"label": "Repositorio", "url": "https://github.com/didierNajas/laboratorioPruebasUnitariasJunit.git"}]
@@ -112,7 +112,7 @@
     "features": ["Organización modular", "Herencia y encapsulamiento"],
     "featuresEn": ["Modular organization", "Inheritance and encapsulation"],
     "technologies": ["JavaScript", "Node.js", "POO"],
-    "image": "imagesPruebasProyectos/pruebaShopOnlyJS.png",
+    "image": "assets/img/projects/pruebaShopOnlyJS.png",
     "alt": "Captura de la tienda online desarrollada con JavaScript",
     "altEn": "Screenshot of the JavaScript online store",
     "links": [{"label": "Repositorio", "url": "https://github.com/didierNajas/shopOnlyJS.git"}]
@@ -130,7 +130,7 @@
     "features": ["Consumo de API externa", "Procesamiento JSON", "Actualización sin recarga"],
     "featuresEn": ["External API integration", "JSON processing", "Updates without page reload"],
     "technologies": ["JavaScript", "HTML5", "CSS3", "APIs REST"],
-    "image": "imagesPruebasProyectos/fotopruebaAplicionClima.png",
+    "image": "assets/img/projects/fotopruebaAplicionClima.png",
     "alt": "Captura de la aplicación del clima",
     "altEn": "Screenshot of the weather app",
     "links": [
@@ -151,7 +151,7 @@
     "features": ["Búsqueda vía API", "Guardar y eliminar elementos", "Actualización dinámica"],
     "featuresEn": ["API search", "Save and remove entries", "Dynamic updates"],
     "technologies": ["JavaScript", "Fetch API", "LocalStorage", "HTML5", "CSS3"],
-    "image": "imagesPruebasProyectos/fotoPruebaPokedex.png",
+    "image": "assets/img/projects/fotoPruebaPokedex.png",
     "alt": "Captura de la Pokédex",
     "altEn": "Pokédex screenshot",
     "links": [
@@ -172,7 +172,7 @@
     "features": ["Tres niveles", "Física de salto", "Detección de colisiones", "Controles de teclado"],
     "featuresEn": ["Three levels", "Jump physics", "Collision detection", "Keyboard controls"],
     "technologies": ["HTML5 Canvas", "JavaScript", "CSS3"],
-    "image": "imagesPruebasProyectos/pruebaBrincoBit.png",
+    "image": "assets/img/projects/pruebaBrincoBit.png",
     "alt": "Captura del juego Brinco Bit",
     "altEn": "Screenshot of the Brinco Bit game",
     "links": [
@@ -193,7 +193,7 @@
     "features": ["Gestión de tareas", "Validación de formularios", "Persistencia de datos"],
     "featuresEn": ["Task management", "Form validation", "Data persistence"],
     "technologies": ["HTML5", "CSS3", "JavaScript"],
-    "image": "imagesPruebasProyectos/pruebaTaskManager.png",
+    "image": "assets/img/projects/pruebaTaskManager.png",
     "alt": "Captura del proyecto Task Manager",
     "altEn": "Screenshot of the Task Manager project",
     "links": [{"label": "Repositorio", "url": "https://github.com/didierNajas/taskManager.git"}]

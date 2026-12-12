@@ -1,8 +1,18 @@
+/** layout.js: Carga estructura compartida y sincroniza el contador del carrito */
+
 import { contarArticulosCarrito } from "../services/cart-service.js";
 import { obtenerIdioma, traducirTexto } from "./language.js";
+import { fetchConTiempoLimite } from "./fetch.js";
 
+/**
+ * Carga un fragmento HTML desde una ruta y lo inserta en el destino indicado.
+ * @param {string} ruta - Ruta relativa del componente.
+ * @param {HTMLElement} destino - Contenedor que recibirá el fragmento.
+ * @returns {Promise<void>} Finaliza después de insertar el contenido.
+ * @throws {Error} Informa errores HTTP o de carga.
+ */
 async function cargarFragmento(ruta, destino) {
-  const respuesta = await fetch(new URL(ruta, document.baseURI));
+  const respuesta = await fetchConTiempoLimite(new URL(ruta, document.baseURI));
   if (!respuesta.ok) throw new Error(`No se pudo cargar ${ruta} (${respuesta.status}).`);
   destino.innerHTML = await respuesta.text();
 }
@@ -31,6 +41,10 @@ export async function montarEstructura() {
   document.addEventListener("portfolio-cart-change", actualizarInsigniaCarrito);
 }
 
+/**
+ * Actualiza el contador y su etiqueta accesible en todos los activadores del carrito.
+ * @returns {void} No devuelve datos; modifica elementos del DOM.
+ */
 export function actualizarInsigniaCarrito() {
   let cantidad = 0;
   try {

@@ -1,0 +1,137 @@
+/* variables.css: Tokens de color, tipografía, radios y superficies para temas Dark/Light */
+
+/* --- Tema oscuro predeterminado --- */
+:root {
+  color-scheme: dark;
+  --bg-primary: #0B0B0D;
+  --bg-surface: #141418;
+  --bg-surface-hover: #1C1C22;
+  --border-subtle: #26262E;
+  --border-accent: #8B1E2D;
+  --accent-primary: #8B1E2D;
+  --accent-vibrant: #D93848;
+  --accent-glow: rgba(139, 30, 45, 0.25);
+  --text-primary: #F4F4F6;
+  --text-secondary: #9E9EA9;
+  --text-muted: #85858F;
+
+  --accent-text: #F27C87;
+  --accent-button: var(--accent-primary);
+  --accent-hover: #A82638;
+  --accent-surface: rgba(139, 30, 45, 0.12);
+  --accent-border-soft: rgba(217, 56, 72, 0.45);
+  --text-on-accent: #FFFFFF;
+  --text-on-dark: #FFFFFF;
+  --color-black: #000000;
+  --overlay: rgba(11, 11, 13, 0.88);
+  --backdrop: rgba(11, 11, 13, 0.58);
+  --chrome-background: #141418;
+  --dashboard-background: #141418;
+  --grid-line: rgba(158, 158, 169, 0.035);
+  --border-soft: rgba(158, 158, 169, 0.17);
+  --border-strong: rgba(158, 158, 169, 0.3);
+  --accent-glow-soft: rgba(217, 56, 72, 0.1);
+  --accent-glow-medium: rgba(217, 56, 72, 0.2);
+  --accent-glow-strong: rgba(217, 56, 72, 0.3);
+  --success: #10B981;
+  --success-text: #A7F3D0;
+  --success-background: rgba(16, 185, 129, 0.1);
+  --success-border: rgba(16, 185, 129, 0.35);
+  --warning-text: #FBBF24;
+  --warning-background: rgba(245, 158, 11, 0.08);
+  --warning-border: rgba(245, 158, 11, 0.25);
+  --danger: #FB7185;
+  --danger-background: rgba(251, 113, 133, 0.1);
+  --danger-border: rgba(251, 113, 133, 0.25);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+  --drawer-shadow: -24px 0 70px rgba(0, 0, 0, 0.24);
+
+  --font-site: Verdana, Geneva, sans-serif;
+  --radius: 18px;
+  --radius-small: 11px;
+
+  --page: var(--bg-primary);
+  --page-raised: var(--bg-surface);
+  --surface: var(--bg-surface);
+  --surface-strong: var(--bg-surface-hover);
+  --surface-soft: var(--accent-surface);
+  --text: var(--text-primary);
+  --text-tertiary: var(--text-muted);
+  --border: var(--border-subtle);
+  --blue: var(--accent-primary);
+  --blue-light: var(--accent-text);
+  --violet: var(--accent-text);
+  --green: var(--success);
+  --ambient-blue: var(--accent-glow);
+  --ambient-violet: rgba(217, 56, 72, 0.08);
+  --header: rgba(20, 20, 24, 0.92);
+  --chrome-text: #F4F4F6;
+  --chrome-text-secondary: #D2D2DA;
+  --chrome-text-muted: #A1A1AB;
+  --accent-text-on-dark: #F27C87;
+}
+
+/* --- Tema claro --- */
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg-primary: #F8F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-hover: #F1F1F5;
+  --border-subtle: #E2E2E8;
+  --border-accent: #8B1E2D;
+  --accent-primary: #8B1E2D;
+  --accent-vibrant: #C42B3B;
+  --accent-glow: rgba(139, 30, 45, 0.12);
+  --text-primary: #111115;
+  --text-secondary: #4A4A55;
+  --text-muted: #6B6B75;
+
+  --accent-text: #8B1E2D;
+  --accent-button: #C42B3B;
+  --accent-hover: #A62232;
+  --accent-surface: rgba(139, 30, 45, 0.06);
+  --accent-border-soft: rgba(139, 30, 45, 0.35);
+  --overlay: rgba(17, 17, 21, 0.88);
+  --backdrop: rgba(17, 17, 21, 0.58);
+  --chrome-background: #141418;
+  --dashboard-background: #141418;
+  --grid-line: rgba(74, 74, 85, 0.045);
+  --border-soft: rgba(74, 74, 85, 0.17);
+  --border-strong: rgba(74, 74, 85, 0.3);
+  --accent-glow-soft: rgba(196, 43, 59, 0.08);
+  --accent-glow-medium: rgba(196, 43, 59, 0.18);
+  --accent-glow-strong: rgba(196, 43, 59, 0.28);
+  --success-text: #166534;
+  --success-background: rgba(22, 101, 52, 0.1);
+  --success-border: rgba(22, 101, 52, 0.3);
+  --warning-text: #854D0E;
+  --warning-background: rgba(133, 77, 14, 0.08);
+  --warning-border: rgba(133, 77, 14, 0.3);
+  --danger: #B4233A;
+  --danger-background: rgba(180, 35, 58, 0.08);
+  --danger-border: rgba(180, 35, 58, 0.3);
+  --shadow: 0 24px 60px rgba(17, 17, 21, 0.09);
+  --drawer-shadow: -24px 0 70px rgba(17, 17, 21, 0.16);
+
+  --page: var(--bg-primary);
+  --page-raised: var(--bg-surface);
+  --surface: var(--bg-surface);
+  --surface-strong: var(--bg-surface-hover);
+  --surface-soft: var(--accent-surface);
+  --text: var(--text-primary);
+  --text-tertiary: var(--text-muted);
+  --border: var(--border-subtle);
+  --blue: var(--accent-primary);
+  --blue-light: var(--accent-text);
+  --violet: var(--accent-text);
+  --green: #166534;
+  --ambient-blue: var(--accent-glow);
+  --ambient-violet: rgba(196, 43, 59, 0.055);
+  --header: rgba(248, 248, 250, 0.92);
+  --chrome-text: #F4F4F6;
+  --chrome-text-secondary: #D2D2DA;
+  --chrome-text-muted: #A1A1AB;
+  --accent-text-on-dark: #F27C87;
+}
+
+

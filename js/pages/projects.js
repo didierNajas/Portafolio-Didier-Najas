@@ -1,9 +1,15 @@
+/** projects.js: Inicializa búsqueda y filtros del listado de proyectos */
+
 import { cargarProyectos } from "../services/catalog-service.js";
 import { crearTarjetaProyecto } from "../components/project-card.js";
 import { escaparHtml, mostrarMensaje } from "../core/dom.js";
 import { obtenerCampoBilingue, obtenerIdioma, traducirTexto } from "../core/language.js";
 
-/** Filtra proyectos por nombre, texto y tecnología. */
+/**
+ * Inicia el listado, filtra proyectos y controla el cambio de idioma.
+ * @returns {Promise<void>} Finaliza después de cargar o mostrar un error.
+ * @throws {Error} Los errores de carga se muestran sin detener el resto de la aplicación.
+ */
 export async function iniciarPaginaProyectos() {
   const cuadrícula = document.querySelector("[data-project-list]");
   const mensaje = document.querySelector("[data-project-list-message]");

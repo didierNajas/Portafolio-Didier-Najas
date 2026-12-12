@@ -1,3 +1,5 @@
+/** catalog.js: Inicializa filtros, orden y acciones del catálogo de servicios */
+
 import { cargarProductos } from "../services/catalog-service.js";
 import { crearTarjetaProducto } from "../components/product-card.js";
 import { agregarAlCarrito } from "../services/cart-service.js";
@@ -5,7 +7,11 @@ import { actualizarInsigniaCarrito } from "../core/layout.js";
 import { escaparHtml, mostrarMensaje } from "../core/dom.js";
 import { obtenerCampoBilingue, obtenerIdioma, traducirTexto } from "../core/language.js";
 
-/** Prepara búsqueda, categorías, orden y botones del catálogo. */
+/**
+ * Inicializa búsqueda, categorías, orden y botones de agregar al carrito.
+ * @returns {Promise<void>} Finaliza después de cargar o mostrar un error.
+ * @throws {Error} Los errores de carga se muestran en la interfaz.
+ */
 export async function iniciarPaginaCatalogo() {
   const cuadrícula = document.querySelector("[data-product-grid]");
   const mensaje = document.querySelector("[data-catalog-message]");

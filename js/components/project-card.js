@@ -1,8 +1,14 @@
+/** project-card.js: Renderiza tarjetas bilingües de proyectos del portafolio */
+
 import { escaparHtml } from "../core/dom.js";
 import { obtenerCampoBilingue, traducirTexto } from "../core/language.js";
 import { crearImagenTarjeta } from "./card-media.js";
 
-/** Construye una tarjeta con texto en el idioma seleccionado. */
+/**
+ * Construye una tarjeta HTML con texto en el idioma seleccionado.
+ * @param {Object} proyecto - Registro completo de proyecto.
+ * @returns {string} Marcado HTML de la tarjeta.
+ */
 export function crearTarjetaProyecto(proyecto) {
   const nombre = obtenerCampoBilingue(proyecto, "name");
   const imagen = crearImagenTarjeta({
@@ -13,7 +19,7 @@ export function crearTarjetaProyecto(proyecto) {
   });
   const tecnologias = proyecto.technologies.map(tecnologia => `<span>${escaparHtml(tecnologia)}</span>`).join("");
   const caracteristicas = obtenerCampoBilingue(proyecto, "features").map(caracteristica => `<li>${escaparHtml(caracteristica)}</li>`).join("");
-  const enlaces = proyecto.links.map(enlace => `<a href="${escaparHtml(enlace.url)}" target="_blank" rel="noopener noreferrer">${escaparHtml(traducirTexto(enlace.label))} ↗</a>`).join("");
+  const enlaces = proyecto.links.map(enlace => `<a href="${escaparHtml(enlace.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escaparHtml(`${traducirTexto(enlace.label)}: ${nombre}; ${traducirTexto("abre en una pestaña nueva")}`)}">${escaparHtml(traducirTexto(enlace.label))} ↗</a>`).join("");
   return `
     <article class="project-card">
       <div class="project-media">${imagen}</div>

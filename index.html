@@ -3,23 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111827">
+  <meta name="theme-color" content="#0B0B0D">
   <meta name="description" content="Portafolio de Didier Alexis Cuan Najas, desarrollador Full Stack Java. Proyectos, tecnologías y soluciones web para negocios.">
+  <meta name="author" content="Didier Alexis Cuan Najas">
+  <meta name="keywords" content="Didier Najas, desarrollador Full Stack Java, Java, Spring Boot, desarrollo web, portafolio">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://didiernajas.github.io/Basic-portafolio/">
   <meta property="og:title" content="Didier Najas — Software Developer & Digital Solutions">
   <meta property="og:description" content="Desarrollo Full Stack Java, proyectos reales y soluciones web para negocios.">
-  <meta property="og:image" content="img/didier-foto.png">
+  <meta property="og:image" content="https://didiernajas.github.io/Basic-portafolio/assets/img/og/portfolio-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vista previa del portafolio de Didier Najas, desarrollador Full Stack Java, junto a su retrato.">
   <title>Didier Najas — Software Developer & Digital Solutions</title>
   <base href="./">
-  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <script src="js/core/theme-preference.js"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/logo.svg">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css">
-  <script>
-    try {
-      const savedTheme = localStorage.getItem('didier.theme');
-      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
-    } catch {}
-  </script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
   <script type="module" src="js/main.js"></script>
 </head>
@@ -27,6 +33,7 @@
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <div data-site-header></div>
   <main id="contenido">
+    <!-- Sección 01: Portada y propuesta profesional -->
     <section class="hero section-wrap" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -46,7 +53,7 @@
         <div class="hero-visual">
           <div class="visual-frame">
             <div class="visual-topline"><span>DN / DEV.LOG</span><span>01 — 04</span></div>
-            <img src="./imagesPruebasProyectos/img/didier-foto.png" alt="Retrato de Didier Alexis Cuan Najas" fetchpriority="high">
+            <img src="assets/img/hero/didier-foto.webp" alt="Retrato de Didier Alexis Cuan Najas" fetchpriority="high" decoding="async">
             <div class="visual-caption">
               <span class="mono-label">BUILDING WITH PURPOSE</span>
               <strong>Ideas claras.<br>Software útil.</strong>
@@ -65,6 +72,7 @@
       </div>
     </section>
 
+    <!-- Indicadores de especialización -->
     <section class="proof-strip" aria-label="Enfoques profesionales">
       <div class="container proof-grid">
         <span>01 <b>Aplicaciones web</b></span>
@@ -74,6 +82,7 @@
       </div>
     </section>
 
+    <!-- Sección 02: Perfil, formación y experiencia -->
     <section class="section-wrap" id="sobre-mi">
       <div class="container">
         <div class="section-heading">
@@ -93,23 +102,23 @@
             <span class="mono-label">FORMACIÓN</span>
             <article class="education-item">
               <span class="timeline-marker"></span>
-              <div><h3>Análisis y Desarrollo de Software (ADSO)</h3><p>SENA · Centro Agroindustrial del Quindío</p><time>Desde febrero de 2025 · En formación</time></div>
+              <div><h3>Análisis y Desarrollo de Software (ADSO)</h3><p>SENA · Centro Agroindustrial del Quindío</p><time datetime="2025-02">Desde febrero de 2025 · En formación</time></div>
             </article>
             <article class="education-item">
               <span class="timeline-marker"></span>
-              <div><h3>Excel Avanzado - Gestion Estrategica de la informacion</h3><p>SENA (Servicio Nacional de Aprendizaje) </p><time>Programa completado - Agosto de 2026</time></div>
+              <div><h3>Excel avanzado — Gestión estratégica de la información</h3><p>SENA (Servicio Nacional de Aprendizaje)</p><time datetime="2026-08">Programa completado · agosto de 2026</time></div>
             </article>
             <article class="education-item">
               <span class="timeline-marker"></span>
-              <div><h3>Desarrollador Junior Full Stack Java</h3><p>Generation Colombia</p><time>Programa completado - junio de 2026</time></div>
+              <div><h3>Desarrollador Junior Full Stack Java</h3><p>Generation Colombia</p><time datetime="2026-06">Programa completado · junio de 2026</time></div>
             </article>
             <article class="education-item">
               <span class="timeline-marker"></span>
-              <div><h3>Gestion y Bases de Datos</h3><p>SENA (Servicio Nacional de Aprendizaje)</p><time>Programa completado - diciembre 2025</time></div>
+              <div><h3>Gestión de bases de datos</h3><p>SENA (Servicio Nacional de Aprendizaje)</p><time datetime="2025-12">Programa completado · diciembre de 2025</time></div>
             </article>
             <article class="education-item">
               <span class="timeline-marker"></span>
-              <div><h3>Java, programación y bases de datos</h3><p>SENA y Politécnico Grancolombiano</p><time>Programa completado - Febrero de 2025</time></div>
+              <div><h3>Java, programación y bases de datos</h3><p>SENA y Politécnico Grancolombiano</p><time datetime="2025-02">Programa completado · febrero de 2025</time></div>
             </article>
           </div>
         </div>
@@ -124,13 +133,14 @@
         <div class="experience-note">
           <span class="mono-label">EXPERIENCIA REGISTRADA</span>
           <div>
-            <h3>Organización y control de inventario partime - Alpina (temporal Addeco)</h3>
-            <p>Los puntos de venta abrían con inventario desorganizado y errores recurrentes de abastecimiento que afectaban las ventas del fin de semana. Asegurar la correcta apertura, clasificación y rotación FIFO del inventario, y detectar inconsistencias en pedidos. generación de reportes, soportando grandes volúmenes de datos. Rediseñé el proceso de apertura de puntos de venta, apliqué control FIFO y realicé auditorías sistemáticas de pedidos contra inventario físico. Detecté y reporté +60 inconsistencias, contribuyendo a una reducción estimada del 20% en errores de abastecimiento durante el periodo evaluado.</p>
+            <h3>Organización y control de inventario a tiempo parcial — Alpina (temporal, Adecco)</h3>
+            <p>Los puntos de venta abrían con el inventario desorganizado y errores recurrentes de abastecimiento que afectaban las ventas del fin de semana. Me encargué de la apertura, clasificación y rotación FIFO del inventario, de detectar inconsistencias en pedidos y de generar reportes para grandes volúmenes de datos. Rediseñé el proceso de apertura de puntos de venta, apliqué control FIFO y realicé auditorías sistemáticas de pedidos contra el inventario físico. Detecté y reporté más de 60 inconsistencias, contribuyendo a una reducción estimada del 20 % en errores de abastecimiento durante el periodo evaluado.</p>
           </div>
           <span class="experience-date">Dic 2025 - Jun 2026</span>
         </div>
       </div>
     </section>
+    <!-- Sección 03: Tecnologías y certificaciones -->
     <section class="section-wrap section-tint" id="tecnologias">
       <svg class="tech-topography" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
         <g fill="none" stroke="currentColor" stroke-width="1.2">
@@ -155,26 +165,27 @@
           <p>Herramientas utilizadas en formación y proyectos. Sin porcentajes de dominio.</p>
         </div>
         <div class="credential-grid" aria-label="Certificaciones registradas">
-          <article class="credential-card"><span class="credential-number">C / 01</span><h3>Programación en Java</h3><p>Politécnico Grancolombiano - febrero de 2025. Certificación que valida competencias avanzadas en Java SE 11, incluyendo sintaxis, POO (herencia, encapsulamiento), manejo de excepciones y persistencia de datos con JPA/Hibernate. Incluye conocimientos en seguridad (Spring Security) y arquitectura de capas para el desarrollo de aplicaciones robustas</p><h3>Backend - APIsRest - SQL</h3><img src="./imagesPruebasProyectos/img/certificado-java.png" alt="Certificado SENA" class="img-fluid" style="width: 220px; height: auto;" loading="lazy"> <br></br>
+          <article class="credential-card"><span class="credential-number">C / 01</span><h3>Programación en Java</h3><p>Politécnico Grancolombiano · febrero de 2025. Certificación que valida competencias avanzadas en Java SE 11, incluyendo sintaxis, POO (herencia y encapsulamiento), manejo de excepciones y persistencia de datos con JPA/Hibernate. Incluye conocimientos en seguridad (Spring Security) y arquitectura de capas para el desarrollo de aplicaciones robustas.</p><h3>Backend · APIs REST · SQL</h3><img src="assets/img/certificates/certificado-java.webp" alt="Certificado de Programación en Java del Politécnico Grancolombiano" class="img-fluid" style="width: 220px; height: auto;" loading="lazy" decoding="async"><br>
           <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>Hibernate</span><span>APIs REST</span><span>Node.js</span><span>MVC (Model-View-Controller)</span><span>Spring Security</span><span>arquitectura por capas</span>
           </article>
-          <article class="credential-card"><span class="credential-number">C / 02</span><h3>Desarrollador Junior Full Stack Java</h3><p>Generation Colombia - junio de 2026. Especialización intensiva en desarrollo web Backend. Dominio de Java, Spring Boot, Node.js y Python. Habilidades en diseño de APIs REST, gestión de bases de datos (PostgreSQL, MongoDB), herramientas de prueba (Postman, Swagger) y metodologías ágiles con Trello y Figma.</p><span></span><h3>Frontend - Backend - APIsRest - SQL</h3><img src="./imagesPruebasProyectos/img/certificado-full-stack.png" alt="Certificado Full Stack" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy"> <br></br>
+          <article class="credential-card"><span class="credential-number">C / 02</span><h3>Desarrollador Junior Full Stack Java</h3><p>Generation Colombia · junio de 2026. Especialización intensiva en desarrollo web backend. Dominio de Java, Spring Boot, Node.js y Python. Habilidades en diseño de APIs REST, gestión de bases de datos (PostgreSQL, MongoDB), herramientas de prueba (Postman, Swagger) y metodologías ágiles con Trello y Figma.</p><span></span><h3>Frontend · Backend · APIs REST · SQL</h3><img src="assets/img/certificates/certificado-full-stack.webp" alt="Certificado de Desarrollador Junior Full Stack Java de Generation Colombia" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy" decoding="async"><br>
           <div class="tag-list">
             <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>React</span><span>Visual Studio Code</span><span>Kiroo</span><span>IA Local</span><span>Arquitectura</span>
           </div></article>
           <article class="credential-card"><span class="credential-number">C / 03</span><h3>Bases de datos y sistemas de gestión</h3><p>SENA - diciembre de 2025. Formación completa en diseño y administración de sistemas de gestión de bases de datos (SGBD). Competencias en SQL y NoSQL, normalización de esquemas, optimización de consultas (CRUD, índices) y estrategias de seguridad y respaldo de datos (backup)</p>
           <h3>SQL - NoSQL - SGBD - CRUD</h3>
-          <img src="./imagesPruebasProyectos/img/certificado-bases-datos.png" alt="Certificado Bases de Datos" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy"> <br></br>
+          <img src="assets/img/certificates/certificado-bases-datos.webp" alt="Certificado de formación en bases de datos del SENA" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy" decoding="async"><br>
           <div class="tag-list">
             <span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>MySQL Workbench</span><span>StarUML</span><span>PSint</span><span>Beekeeper Studio</span><span>Draw.io</span><span>Diagramas de flujo</span></div>
           </article>
-          <article class="credential-card"><span class="credential-number">C / 04</span><h3>Excel avanzado y herramientas</h3><p>SENA - Agosto de 2026. Formación avanzada en el uso de Microsoft Excel para la gestión estratégica de la información. Competencias en funciones complejas, tablas dinámicas, análisis de datos, dashboarding, automatización con macros básicas y modelado financiero para la toma de decisiones empresariales.</p><h3>Herramientas & prácticas</h3><img src="./imagesPruebasProyectos/img/certificado-excel-avanzado.png" alt="Certificado Excel Avanzado" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy"> <br></br>
+          <article class="credential-card"><span class="credential-number">C / 04</span><h3>Excel avanzado y herramientas</h3><p>SENA · agosto de 2026. Formación avanzada en el uso de Microsoft Excel para la gestión estratégica de la información. Competencias en funciones complejas, tablas dinámicas, análisis de datos, paneles, automatización con macros básicas y modelado financiero para la toma de decisiones empresariales.</p><h3>Herramientas y prácticas</h3><img src="assets/img/certificates/certificado-excel-avanzado.webp" alt="Certificado de Excel avanzado del SENA" class="img-fluid mt-3" style="width: 220px; height: auto;" loading="lazy" decoding="async"><br>
             <div class="tag-list"><span>Git</span><span>GitHub</span><span>Postman</span><span>JUnit</span><span>Mockito</span><span>Maven</span><span>NPM</span><span>Swagger</span><span>Figma</span><span>Trello</span><span>Python</span><span>Arquitectura por capas</span><span>UX/UI</span></div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Contenedor dinámico de proyectos destacados -->
     <section class="section-wrap" id="proyectos">
       <div class="container">
         <div class="section-heading section-heading-row">
@@ -186,26 +197,27 @@
       </div>
     </section>
 
+    <!-- Bloque destacado de soluciones para negocios -->
     <section class="solutions-band">
       <div class="container solutions-inner">
         <div class="solutions-copy"><p class="eyebrow">SOLUCIONES WEB PARA NEGOCIOS</p><h2>Software pensado<br>para resolver.</h2><p>Explora servicios digitales configurables para pequeñas empresas. Alcance, precio y tiempos se acuerdan en cada cotización.</p></div>
-        <picture class="solutions-visual">
-          <source srcset="assets/images/solutions/web-empresarial.gif" type="image/gif" media="(prefers-reduced-motion: no-preference)">
-          <img src="assets/images/solutions/web-empresarial.webp" alt="Vista previa de un sitio web empresarial en computadora, tableta y celular." loading="lazy" decoding="async">
-        </picture>
+        <div class="solutions-visual">
+          <img src="assets/img/solutions/web-empresarial.webp" alt="Vista previa de un sitio web empresarial en computadora, tableta y celular." loading="lazy" decoding="async">
+        </div>
         <a href="pages/catalog.html" class="button button-light">Conocer soluciones <span aria-hidden="true">↗</span></a>
         <span class="solutions-art" aria-hidden="true">&lt;/&gt;</span>
       </div>
     </section>
 
+    <!-- Sección 04: Contacto directo -->
     <section class="section-wrap contact-section" id="contacto">
       <div class="container contact-grid">
         <div><p class="eyebrow">04 / CONTACTO</p><h2>Conversemos<br>sobre tu proyecto<span class="heading-period">.</span></h2><p>Cuéntame qué necesitas y revisamos juntos el siguiente paso.</p></div>
         <div class="contact-card">
           <span class="mono-label">CANAL DIRECTO</span>
           <p>La solicitud se preparará para que la revises y la envíes desde WhatsApp. No se guardan tus datos en este sitio.</p>
-          <a class="button button-primary" href="https://wa.me/573164516626" target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a>
-          <div class="contact-links"><a href="https://github.com/didierNajas" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/didier-alexis-cuan-najas-developer-full-stack/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+          <a class="button button-primary" href="https://wa.me/573164516626" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Didier Najas por WhatsApp en una pestaña nueva">Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a>
+          <div class="contact-links"><a href="https://github.com/didierNajas" target="_blank" rel="noopener noreferrer" aria-label="Abrir el perfil de GitHub de Didier Najas en una pestaña nueva">GitHub ↗</a><a href="https://www.linkedin.com/in/didier-alexis-cuan-najas-developer-full-stack/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el perfil de LinkedIn de Didier Najas en una pestaña nueva">LinkedIn ↗</a></div>
         </div>
       </div>
     </section>

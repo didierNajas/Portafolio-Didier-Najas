@@ -1,3 +1,5 @@
+/** product-detail.js: Presenta el detalle y los servicios relacionados */
+
 import { cargarProductos } from "../services/catalog-service.js";
 import { agregarAlCarrito } from "../services/cart-service.js";
 import { actualizarInsigniaCarrito } from "../core/layout.js";
@@ -5,7 +7,11 @@ import { escaparHtml, formatearPrecio, crearRutaLocal, mostrarMensaje } from "..
 import { crearTarjetaProducto } from "../components/product-card.js";
 import { obtenerCampoBilingue, traducirTexto } from "../core/language.js";
 
-/** Presenta el servicio elegido y opciones relacionadas. */
+/**
+ * Carga el servicio indicado por la URL y registra sus acciones.
+ * @returns {Promise<void>} Finaliza después de dibujar el detalle o mostrar un error.
+ * @throws {Error} Los errores de carga se muestran en la interfaz.
+ */
 export async function iniciarDetalleProducto() {
   const detalle = document.querySelector("[data-product-detail]");
   if (!detalle) return;
@@ -39,7 +45,7 @@ export async function iniciarDetalleProducto() {
 
       detalle.innerHTML = `
         <div class="detail-layout">
-          <div class="detail-art"><img src="${escaparHtml(crearRutaLocal(producto.animatedImage || producto.image))}" alt="${escaparHtml(`${traducirTexto("Ilustración:")} ${obtenerCampoBilingue(producto, "name")}`)}"></div>
+          <div class="detail-art"><img src="${escaparHtml(crearRutaLocal(producto.image))}" alt="${escaparHtml(`${traducirTexto("Ilustración:")} ${obtenerCampoBilingue(producto, "name")}`)}" decoding="async"></div>
           <div class="detail-copy">
             <p class="eyebrow">${escaparHtml(obtenerCampoBilingue(producto, "category"))}</p>
             <h1>${escaparHtml(obtenerCampoBilingue(producto, "name"))}<span class="heading-period">.</span></h1>
@@ -58,7 +64,7 @@ export async function iniciarDetalleProducto() {
             <p class="detail-disclaimer">${escaparHtml(traducirTexto("La lista tecnológica es orientativa; el alcance concreto se define antes de cotizar."))}</p>
             <div class="detail-actions">
               <button class="button button-primary" type="button" data-add-product="${escaparHtml(producto.id)}">${escaparHtml(traducirTexto("Agregar a solicitud"))}</button>
-              ${producto.demo ? `<a class="button button-secondary" href="${escaparHtml(producto.demo)}" target="_blank" rel="noopener noreferrer">${escaparHtml(traducirTexto("Ver referencia"))} ↗</a>` : ""}
+              ${producto.demo ? `<a class="button button-secondary" href="${escaparHtml(producto.demo)}" target="_blank" rel="noopener noreferrer" aria-label="${escaparHtml(`${traducirTexto("Ver referencia")}: ${obtenerCampoBilingue(producto, "name")}; ${traducirTexto("abre en una pestaña nueva")}`)}">${escaparHtml(traducirTexto("Ver referencia"))} ↗</a>` : ""}
             </div>
             <p class="form-feedback" data-detail-feedback role="status" aria-live="polite"></p>
           </div>

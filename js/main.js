@@ -1,3 +1,5 @@
+/** main.js: Orquesta la carga compartida, el idioma, el tema y la página activa */
+
 import { montarEstructura } from "./core/layout.js";
 import { inicializarTema } from "./core/theme.js";
 import { iniciarPaginaInicio } from "./pages/home.js";
@@ -10,7 +12,11 @@ import { inicializarIdioma, traducirTexto } from "./core/language.js";
 import { iniciarInteracciones } from "./core/interactions.js";
 import { iniciarCarritoLateral } from "./components/cart-drawer.js";
 
-// Punto de entrada: primero monta la estructura, luego el idioma y la página actual.
+/**
+ * Inicializa la aplicación y selecciona el iniciador correspondiente a la página activa.
+ * @returns {Promise<void>} Finaliza después de montar estructura y contenido.
+ * @throws {Error} Propaga errores no controlados para que el manejador global los muestre.
+ */
 async function iniciarAplicacion() {
   await montarEstructura();
   inicializarIdioma();

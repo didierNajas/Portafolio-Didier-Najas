@@ -1,3 +1,5 @@
+/** cart-drawer.js: Controla el panel lateral de selección y sus acciones */
+
 import {
   actualizarCantidadCarrito,
   calcularCarrito,
@@ -9,6 +11,12 @@ import { cargarProductos } from "../services/catalog-service.js";
 import { crearRutaLocal, escaparHtml, formatearPrecio } from "../core/dom.js";
 import { obtenerCampoBilingue, traducirTexto } from "../core/language.js";
 
+/**
+ * Construye la fila visual de un servicio disponible.
+ * @param {Object} producto - Servicio publicado.
+ * @param {number} cantidad - Cantidad seleccionada.
+ * @returns {string} Marcado HTML de la fila.
+ */
 function crearFilaServicio(producto, cantidad) {
   const nombre = obtenerCampoBilingue(producto, "name");
   const precio = producto.price === null
@@ -18,7 +26,7 @@ function crearFilaServicio(producto, cantidad) {
 
   return `
     <article class="cart-drawer-item">
-      <img src="${escaparHtml(crearRutaLocal(producto.image))}" alt="" loading="lazy">
+      <img src="${escaparHtml(crearRutaLocal(producto.image))}" alt="" loading="lazy" decoding="async">
       <div class="cart-drawer-item-info">
         <h3>${escaparHtml(nombre)}</h3>
         <p>${escaparHtml(obtenerCampoBilingue(producto, "category"))}</p>
@@ -48,6 +56,15 @@ function crearFilaNoDisponible(id) {
     </article>`;
 }
 
+/**
+ * Actualiza filas, subtotal, estado y contador del panel lateral.
+ * @param {Array<Object>} productos - Catálogo completo.
+ * @param {HTMLElement} elementos - Contenedor de líneas.
+ * @param {HTMLElement} resumen - Contenedor de totales.
+ * @param {HTMLElement} contador - Elemento de cantidad.
+ * @param {HTMLElement} estado - Elemento de mensajes.
+ * @returns {void} Modifica el DOM del carrito.
+ */
 function dibujarCarrito(productos, elementos, resumen, contador, estado) {
   let carrito;
   try {
@@ -99,6 +116,10 @@ function dibujarCarrito(productos, elementos, resumen, contador, estado) {
   resumen.hidden = false;
 }
 
+/**
+ * Inicializa el diálogo lateral y maneja apertura, cambios y cierre.
+ * @returns {void} Instala los manejadores del panel.
+ */
 export function iniciarCarritoLateral() {
   const activar = document.querySelector("[data-cart-drawer-open]");
   const diálogo = document.querySelector("[data-cart-drawer]");

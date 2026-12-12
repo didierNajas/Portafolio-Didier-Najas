@@ -17,8 +17,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": null,
-    "image": "assets/images/solutions/web-empresarial.webp",
-    "animatedImage": "assets/images/solutions/web-empresarial.gif",
+    "image": "assets/img/solutions/web-empresarial.webp",
+    "animatedImage": "assets/img/solutions/web-empresarial-animated.webp",
     "featured": true
   },
   {
@@ -39,8 +39,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": "https://historiasdecafe.github.io/e_commerce_historias_de_cafe/pages/home/home.html",
-    "image": "assets/images/solutions/tienda-virtual.webp",
-    "animatedImage": "assets/images/solutions/tienda-virtual.gif",
+    "image": "assets/img/solutions/tienda-virtual.webp",
+    "animatedImage": "assets/img/solutions/tienda-virtual-animated.webp",
     "featured": true
   },
   {
@@ -61,8 +61,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": null,
-    "image": "assets/images/solutions/catalogo-digital.webp",
-    "animatedImage": "assets/images/solutions/catalogo-digital.gif",
+    "image": "assets/img/solutions/catalogo-digital.webp",
+    "animatedImage": "assets/img/solutions/catalogo-digital-animated.webp",
     "featured": false
   },
   {
@@ -83,8 +83,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": null,
-    "image": "assets/images/solutions/sistema-administrativo.webp",
-    "animatedImage": "assets/images/solutions/sistema-administrativo.gif",
+    "image": "assets/img/solutions/sistema-administrativo.webp",
+    "animatedImage": "assets/img/solutions/sistema-administrativo-animated.webp",
     "featured": false
   },
   {
@@ -105,8 +105,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": "https://didiernajas.github.io/veterinary_web_site_frontend/",
-    "image": "assets/images/solutions/sistema-gestion.webp",
-    "animatedImage": "assets/images/solutions/sistema-gestion.gif",
+    "image": "assets/img/solutions/sistema-gestion.webp",
+    "animatedImage": "assets/img/solutions/sistema-gestion-animated.webp",
     "featured": true
   },
   {
@@ -127,8 +127,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": null,
-    "image": "assets/images/solutions/api-backend.webp",
-    "animatedImage": "assets/images/solutions/api-backend.gif",
+    "image": "assets/img/solutions/api-backend.webp",
+    "animatedImage": "assets/img/solutions/api-backend-animated.webp",
     "featured": false
   },
   {
@@ -149,8 +149,8 @@
     "availabilityEn": "Availability by request",
     "developmentTime": null,
     "demo": null,
-    "image": "assets/images/solutions/software-personalizado.webp",
-    "animatedImage": "assets/images/solutions/software-personalizado.gif",
+    "image": "assets/img/solutions/software-personalizado.webp",
+    "animatedImage": "assets/img/solutions/software-personalizado-animated.webp",
     "featured": false
   }
 ]
