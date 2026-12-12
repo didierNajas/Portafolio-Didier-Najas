@@ -21,17 +21,31 @@ Configura GitHub Pages para publicar la raíz del repositorio desde la rama apro
 - `index.html`: portada, perfil, formación, tecnologías, proyectos y contacto.
 - `pages/`: catálogo, detalle de servicio, proyectos, carrito y dashboard demostrativo.
 - `components/`: navegación, pie de página y panel lateral del carrito compartidos.
-- `css/main.css`: estilos, temas, diseño adaptable, fondo decorativo y movimiento localizado en tarjetas.
+- `css/variables.css`: tokens de color, tipografía y temas.
+- `css/base.css`: estilos globales y elementos base.
+- `css/layout.css`: navegación, pie de página y panel lateral del carrito.
+- `css/components.css`: componentes y secciones de las páginas.
+- `css/responsive.css`: mejoras progresivas para tabletas y escritorio; los estilos base priorizan móvil.
+- `css/main.css`: agregador de compatibilidad; las páginas cargan los módulos CSS directamente.
 - `js/main.js`: punto de entrada y selección del módulo de cada página.
-- `js/core/`: almacenamiento local, diseño compartido, tema, idioma, DOM e interacciones por tarjeta.
+- `js/core/`: almacenamiento local, diseño compartido, tema, idioma, DOM, límite de tiempo para solicitudes e interacciones.
 - `js/services/`: carga de datos, carrito y preparación de solicitudes.
 - `js/components/`: tarjetas reutilizables, controles de imágenes animadas y panel lateral del carrito.
 - `js/pages/`: comportamiento específico de cada página.
 - `data/products.json`: servicios y precios configurables.
-- `data/projects.json`: proyectos, tecnologías, capturas y enlaces.
-- `assets/images/solutions/`: ilustraciones del catálogo.
+- `data/projects.json`: proyectos, tecnologías, capturas y enlaces; las imágenes están bajo `assets/img/projects/`.
+- `assets/img/`: identidad visual, retrato, certificados, proyectos e ilustraciones de soluciones.
+- `assets/docs/`: CV y currículum PDF enlazados desde la navegación.
+- `_unused_backup/`: respaldo local ignorado por Git; no forma parte del sitio publicado.
 
 El código nuevo y sus ayudas de lectura usan nombres y comentarios en español. Se conservan las claves actuales de los archivos JSON para no romper el formato de datos ya utilizado.
+
+## Recursos y carga de datos
+
+- Las soluciones usan pósteres WebP estáticos; las animaciones WebP se solicitan solo al interactuar con una tarjeta. El detalle del servicio usa el póster estático.
+- El retrato del Hero prioriza la descarga y las imágenes fuera de la vista inicial se cargan de forma diferida.
+- Las solicitudes de datos y fragmentos compartidos tienen un límite de 10 segundos. Si se agota, la página muestra su estado de error en vez de dejar el indicador de carga indefinidamente.
+- Los originales PNG/GIF y los archivos sin referencias confirmadas se conservan localmente en `_unused_backup/`, excluidos del repositorio mediante `.gitignore`.
 
 ## Idioma, tema y almacenamiento
 
@@ -45,7 +59,7 @@ El código nuevo y sus ayudas de lectura usan nombres y comentarios en español.
 
 En `data/products.json`, cada servicio tiene un `id`, nombre, categoría, descripción, tipo, disponibilidad, tecnologías e ilustración. Para animar una imagen en las tarjetas, conserva en `image` su póster estático y agrega la ruta del GIF en `animatedImage`; se reproduce al pasar el puntero o enfocar la tarjeta, y un clic permite mantener o detener la animación. Para mostrarlo en inglés agrega también `nameEn`, `categoryEn`, `descriptionEn`, `typeEn` y `availabilityEn`. Los precios sin definir deben seguir como `null`; el sitio mostrará “Consultar precio” o “Ask for a quote”. No agregues plazos, funciones ni enlaces de demostración sin confirmarlos.
 
-En `data/projects.json`, conserva los datos en español y agrega los campos equivalentes terminados en `En` para el texto en inglés: `nameEn`, `subtitleEn`, `descriptionEn`, `contributionEn`, `featuresEn` y `altEn`. Para animar la imagen de una tarjeta, usa `image` como póster estático y agrega la ruta del GIF en `animatedImage`. Los nombres de tecnologías y las marcas de los proyectos se mantienen sin traducir.
+En `data/projects.json`, conserva los datos en español y agrega los campos equivalentes terminados en `En` para el texto en inglés: `nameEn`, `subtitleEn`, `descriptionEn`, `contributionEn`, `featuresEn` y `altEn`. Para animar la imagen de una tarjeta, usa `image` como póster estático y agrega la ruta del WebP animado en `animatedImage`. Los nombres de tecnologías y las marcas de los proyectos se mantienen sin traducir.
 
 ## Carrito y solicitudes
 
@@ -61,4 +75,4 @@ La interfaz puede recorrerse con teclado. Las animaciones de entrada y el fondo 
 
 ## Privacidad antes de publicar
 
-Las imágenes originales de certificados no se muestran en las páginas rediseñadas, pero permanecen en la carpeta pública del repositorio. Una publicación puede permitir abrirlas con su URL directa. Antes de desplegar, reemplázalas por copias redactadas o exclúyelas de la fuente publicada.
+Las vistas WebP de los certificados y los documentos PDF enlazados son recursos públicos del sitio y pueden abrirse directamente por URL. Los PNG/GIF originales y recursos sin uso se conservan solo en `_unused_backup/`, que está ignorado por Git. Ignorar o retirar un archivo del índice no elimina sus versiones de commits anteriores; si esos binarios ya se publicaron y necesitas retirarlos del historial remoto, debe evaluarse por separado.

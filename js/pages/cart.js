@@ -1,3 +1,5 @@
+/** cart.js: Gestiona cantidades y prepara solicitudes de cotización */
+
 import { cargarProductos } from "../services/catalog-service.js";
 import {
   calcularCarrito, vaciarCarrito, leerCarrito, eliminarDelCarrito, actualizarCantidadCarrito
@@ -7,7 +9,11 @@ import { actualizarInsigniaCarrito } from "../core/layout.js";
 import { escaparHtml, formatearPrecio, crearRutaLocal } from "../core/dom.js";
 import { obtenerCampoBilingue, obtenerIdioma, traducirTexto } from "../core/language.js";
 
-/** Dibuja la selección persistente y permite preparar una cotización externa. */
+/**
+ * Inicializa la vista de selección y el formulario de cotización.
+ * @returns {Promise<void>} Finaliza después de dibujar o mostrar un error.
+ * @throws {Error} Los errores de carga se muestran en la interfaz.
+ */
 export async function iniciarPaginaCarrito() {
   const vista = document.querySelector("[data-cart-view]");
   if (!vista) return;
@@ -166,7 +172,7 @@ export async function iniciarPaginaCarrito() {
           notes: String(datosFormulario.get("notes") ?? "").trim(),
           language: obtenerIdioma()
         }));
-        respuesta.innerHTML = `${escaparHtml(traducirTexto("Revisa y envía la solicitud desde WhatsApp:"))} <a href="${escaparHtml(url)}" target="_blank" rel="noopener noreferrer">${escaparHtml(traducirTexto("Abrir solicitud preparada ↗"))}</a>.`;
+        respuesta.innerHTML = `${escaparHtml(traducirTexto("Revisa y envía la solicitud desde WhatsApp:"))} <a href="${escaparHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escaparHtml(traducirTexto("Abrir solicitud preparada ↗"))}">${escaparHtml(traducirTexto("Abrir solicitud preparada ↗"))}</a>.`;
       } catch (error) {
         console.error("No se pudo preparar la solicitud.", error);
         respuesta.textContent = traducirTexto("No se pudo preparar la solicitud. Revisa tu selección e inténtalo otra vez.");

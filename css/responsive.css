@@ -1,0 +1,119 @@
+/* responsive.css: Adaptaciones de presentación para distintos tamaños de pantalla */
+
+/* --- Breakpoints móviles y tablet --- */
+@media (min-width: 576px) {
+  h1 { font-size: clamp(2.7rem, 6vw, 5.6rem); }
+  .hero-visual { min-height: 410px; }
+  .visual-frame { width: min(76%, 340px); height: 380px; }
+  .orbit-one { width: 370px; height: 370px; }
+  .orbit-two { width: 430px; height: 430px; }
+  .hero-mark { top: 8%; right: 6%; font-size: 2.2rem; }
+  .hero-actions .button { flex: 0 0 auto; }
+  .hero-bottom .mono-label:last-child { display: inline; }
+  .proof-grid { gap: .75rem; }
+  .proof-grid b { font-size: .72rem; }
+  .education-panel { padding: 1.2rem; }
+  .experience-note { gap: .5rem; padding: 1rem; }
+  .experience-date { grid-column: 2; grid-row: 2; }
+  .credential-card { min-height: 145px; padding: 1rem; }
+  .tech-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tech-card { min-height: 195px; }
+  .project-grid, .product-grid, .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-media { height: 190px; }
+  .catalog-toolbar { grid-template-columns: minmax(0, 1fr) 1fr; }
+  .search-control { grid-column: 1 / -1; }
+  .footer-main { grid-template-columns: auto 1fr; }
+  .footer-main nav { grid-column: 1 / -1; gap: .7rem; }
+  .footer-bottom { flex-direction: row; gap: 1rem; }
+  .cart-line { grid-template-columns: 112px minmax(0, 1fr) auto; gap: 1rem; }
+  .cart-line img { width: 112px; height: 80px; }
+  .cart-line-actions { grid-column: auto; flex-direction: column; align-items: flex-end; }
+  .form-grid { grid-template-columns: 1fr 1fr; }
+  .form-wide { grid-column: 1 / -1; }
+  .quote-actions { align-items: center; flex-direction: row; }
+  .quote-actions .button { width: auto; }
+  .dashboard-main { padding-inline: 1rem; }
+  .dashboard-topbar { align-items: flex-start; flex-direction: column; }
+  .dashboard-top-actions { width: 100%; justify-content: space-between; }
+  .dashboard-nav-link { padding: .6rem .35rem; }
+  .cart-drawer-item { grid-template-columns: 58px minmax(0, 1fr) auto; gap: .7rem; padding: .7rem; }
+  .cart-drawer-item > img { width: 58px; height: 58px; }
+  .cart-drawer-header { padding-inline: 1.25rem; }
+  .catalog-cta-inner { align-items: center; flex-direction: row; }
+}
+
+/* --- Breakpoints de escritorio --- */
+@media (min-width: 768px) {
+  .section-wrap { padding: clamp(4.5rem, 8vw, 7.5rem) 0; }
+  .section-heading-row { align-items: end; flex-direction: row; }
+  .hero { min-height: 690px; padding-top: 5rem; padding-bottom: 2rem; }
+  .hero-grid { min-height: 565px; grid-template-columns: 1fr .78fr; }
+  .hero-copy { padding: 2.5rem 0 3rem; }
+  .hero-visual { min-height: 410px; margin-top: 0; }
+  .visual-frame { width: min(81%, 370px); height: 390px; }
+  .orbit-one { width: 390px; height: 390px; }
+  .orbit-two { width: 460px; height: 460px; }
+  .hero-bottom { margin-top: 0; }
+  .proof-grid { grid-template-columns: repeat(4, 1fr); }
+  .about-grid { grid-template-columns: .9fr 1.1fr; }
+  .contact-grid { grid-template-columns: 1fr .8fr; }
+  .detail-layout { grid-template-columns: 1fr .9fr; }
+  .experience-note { grid-template-columns: 180px minmax(0, 1fr) auto; gap: 1.3rem; padding: 1.25rem 1.4rem; }
+  .experience-note .mono-label { grid-column: auto; }
+  .experience-date { grid-column: auto; grid-row: auto; }
+  .project-grid-full { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .solutions-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, .8fr); align-items: center; }
+  .solutions-visual { grid-column: 2; grid-row: 1 / span 2; width: 100%; }
+  .solutions-inner > .button { grid-column: 1; grid-row: 2; justify-self: start; }
+  .solutions-art { right: 12%; font-size: 14rem; }
+  .catalog-toolbar { grid-template-columns: minmax(220px, 1fr) 230px 190px; }
+  .search-control { grid-column: auto; }
+  .catalog-cta-inner { align-items: center; flex-direction: row; }
+  .footer-main { grid-template-columns: auto 1fr; }
+  .cart-layout { grid-template-columns: minmax(0, 1fr) 300px; }
+  .cart-summary { position: sticky; top: 100px; }
+  .dashboard-layout { grid-template-columns: 205px minmax(0, 1fr); }
+  .dashboard-sidebar { position: sticky; top: 0; height: 100vh; padding: 1.2rem .9rem; }
+  .dashboard-sidebar nav { grid-template-columns: 1fr; }
+  .dashboard-nav-link { justify-content: flex-start; font-size: .79rem; }
+  .dashboard-nav-link { padding: .68rem .75rem; }
+  .dashboard-nav-link span { display: inline; }
+  .dashboard-return { margin-top: auto; }
+  .dashboard-main { padding: 1.6rem clamp(1rem, 3vw, 2.6rem) 2rem; }
+  .dashboard-topbar { align-items: center; flex-direction: row; }
+  .dashboard-top-actions { width: auto; justify-content: flex-start; }
+  .chart-grid { grid-template-columns: 1fr 1fr; }
+  .dashboard-category-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* --- Breakpoints amplios --- */
+@media (min-width: 1200px) {
+  .hero-grid { grid-template-columns: 1.08fr .92fr; }
+  .hero-visual { min-height: 490px; }
+  .visual-frame { height: 450px; }
+  .orbit-one { width: 470px; height: 470px; }
+  .orbit-two { width: 560px; height: 560px; }
+  .credential-grid, .tech-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .project-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .product-grid, .related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .footer-main { grid-template-columns: auto 1fr auto; }
+  .footer-main nav { grid-column: auto; }
+  .cart-layout { grid-template-columns: minmax(0, 1fr) 340px; }
+  .dashboard-layout { grid-template-columns: 246px minmax(0, 1fr); }
+  .metric-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .solutions-inner { grid-template-columns: minmax(0, 1.15fr) minmax(280px, .8fr) auto; }
+  .solutions-visual { grid-column: auto; grid-row: auto; }
+  .solutions-inner > .button { grid-column: auto; grid-row: auto; justify-self: end; }
+}
+
+/* --- Preferencia de movimiento reducido --- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .solutions-band::before, .solutions-band::after, .site-header::before, .site-header::after, .site-footer::before, .site-footer::after, .tech-topography { animation: none; }
+  .project-card:hover, .product-card:hover { transform: none; }
+  .project-media:hover > img, .project-media:active > img,
+  .project-media:hover .media-motion-control img, .project-media:active .media-motion-control img,
+  .product-art:hover > img, .product-art:active > img,
+  .product-art:hover .media-motion-control img, .product-art:active .media-motion-control img,
+  .media-motion-control:focus-visible img { transform: none; }
+}

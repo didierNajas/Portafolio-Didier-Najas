@@ -1,3 +1,5 @@
+/** interactions.js: Coordina movimiento, gradientes, revelado y navegación interactiva */
+
 const SELECTORES_ANIMABLES = [
   ".hero-copy", ".visual-frame", ".proof-grid span", ".about-lead", ".education-panel",
   ".experience-note", ".credential-card", ".tech-card", ".solutions-inner > div",
@@ -7,6 +9,12 @@ const SELECTORES_ANIMABLES = [
 
 const elementosObservados = new WeakSet();
 
+/**
+ * Cambia entre póster y animación según interacción y preferencias de movimiento.
+ * @param {HTMLElement} control - Control multimedia que activa la animación.
+ * @param {MediaQueryList} movimientoReducido - Estado actual de preferencia de movimiento.
+ * @returns {void} Actualiza la imagen del control.
+ */
 function actualizarImagenAnimada(control, movimientoReducido) {
   if (control.disabled) return;
   const imagen = control.querySelector("img");
@@ -20,6 +28,10 @@ function actualizarImagenAnimada(control, movimientoReducido) {
   if (ruta && imagen.getAttribute("src") !== ruta) imagen.src = ruta;
 }
 
+/**
+ * Registra eventos de puntero y foco para las animaciones de tarjetas.
+ * @returns {void} Instala manejadores globales de interacción.
+ */
 function iniciarMovimientoTarjetas() {
   const punteroConHover = window.matchMedia("(hover: hover) and (pointer: fine)");
   const movimientoReducido = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -108,6 +120,10 @@ function iniciarMovimientoTarjetas() {
   });
 }
 
+/**
+ * Activa gradientes que siguen al puntero en superficies compatibles.
+ * @returns {void} Instala manejadores según capacidades de entrada.
+ */
 function iniciarGradientesInteractivos() {
   const superficies = document.querySelectorAll(".solutions-band, .site-header, .site-footer");
   const punteroFino = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -141,6 +157,12 @@ function iniciarGradientesInteractivos() {
   });
 }
 
+/**
+ * Marca elementos nuevos para su revelado progresivo y los observa.
+ * @param {Node} raiz - Nodo donde buscar elementos animables.
+ * @param {IntersectionObserver} observador - Observador que controlará la visibilidad.
+ * @returns {void} Actualiza clases y registra elementos.
+ */
 function observarElementos(raiz, observador) {
   const candidatos = [];
   if (raiz instanceof Element && raiz.matches(SELECTORES_ANIMABLES)) candidatos.push(raiz);
@@ -156,7 +178,8 @@ function observarElementos(raiz, observador) {
 }
 
 /**
- * Añade entradas suaves a las secciones y elementos que aparecen al desplazarse.
+ * Inicializa animaciones, revelado al desplazarse y navegación móvil.
+ * @returns {void} Configura interacciones globales sin devolver datos.
  */
 export function iniciarInteracciones() {
   const movimientoReducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

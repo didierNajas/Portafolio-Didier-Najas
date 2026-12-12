@@ -1,3 +1,5 @@
+/** dashboard.js: Muestra datos demostrativos y gráficos locales del panel */
+
 import { cargarProductos } from "../services/catalog-service.js";
 import { escaparHtml, formatearPrecio } from "../core/dom.js";
 import { obtenerCampoBilingue, obtenerIdioma, traducirTexto } from "../core/language.js";
@@ -22,7 +24,11 @@ function opcionesDeGráfico() {
   };
 }
 
-/** Presenta cifras de ejemplo y gráficos; nunca los trata como ventas reales. */
+/**
+ * Presenta cifras de ejemplo y gráficos sin tratarlos como ventas reales.
+ * @returns {Promise<void>} Finaliza después de cargar o mostrar errores del panel.
+ * @throws {Error} Los errores de datos se muestran dentro de los marcos gráficos.
+ */
 export async function iniciarPanelDemostrativo() {
   if (document.body.dataset.page !== "dashboard") return;
   try {

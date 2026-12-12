@@ -1,8 +1,14 @@
+/** product-card.js: Renderiza tarjetas bilingües de servicios del catálogo */
+
 import { escaparHtml, formatearPrecio } from "../core/dom.js";
 import { obtenerCampoBilingue, traducirTexto } from "../core/language.js";
 import { crearImagenTarjeta } from "./card-media.js";
 
-/** Crea una ficha de catálogo para el idioma activo. */
+/**
+ * Crea una ficha de catálogo para el idioma activo.
+ * @param {Object} producto - Registro completo del servicio.
+ * @returns {string} Marcado HTML de la tarjeta.
+ */
 export function crearTarjetaProducto(producto) {
   const enlaceDetalle = `pages/product-detail.html?id=${encodeURIComponent(producto.id)}`;
   const nombre = obtenerCampoBilingue(producto, "name");

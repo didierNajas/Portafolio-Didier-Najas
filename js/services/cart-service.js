@@ -1,3 +1,5 @@
+/** cart-service.js: Gestiona persistencia, cantidades y totales de la selección */
+
 import { claveCarrito, leerJsonLocal, guardarJsonLocal } from "../core/storage.js";
 
 function validarCarrito(carrito) {
@@ -10,6 +12,11 @@ function validarCarrito(carrito) {
   });
 }
 
+/**
+ * Lee y valida el carrito almacenado en el navegador.
+ * @returns {Array<{id:string, quantity:number}>} Selección válida.
+ * @throws {Error} Informa datos locales inválidos.
+ */
 export function leerCarrito() {
   return validarCarrito(leerJsonLocal(claveCarrito, []));
 }
@@ -20,6 +27,11 @@ function guardarCarrito(carrito) {
   return carrito;
 }
 
+/**
+ * Agrega un producto o incrementa su cantidad hasta el máximo permitido.
+ * @param {string} idProducto - Identificador del servicio.
+ * @returns {Array<{id:string, quantity:number}>} Carrito actualizado.
+ */
 export function agregarAlCarrito(idProducto) {
   const carrito = leerCarrito();
   const existente = carrito.find(articulo => articulo.id === idProducto);
@@ -31,6 +43,13 @@ export function agregarAlCarrito(idProducto) {
   return guardarCarrito(carrito);
 }
 
+/**
+ * Cambia la cantidad solicitada de un servicio existente.
+ * @param {string} idProducto - Identificador del servicio.
+ * @param {number} cantidad - Nueva cantidad entre 1 y 99.
+ * @returns {Array<{id:string, quantity:number}>} Carrito actualizado.
+ * @throws {Error} Informa cantidades fuera de rango o elementos inexistentes.
+ */
 export function actualizarCantidadCarrito(idProducto, cantidad) {
   if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99) {
     throw new Error("La cantidad debe estar entre 1 y 99.");
@@ -42,18 +61,37 @@ export function actualizarCantidadCarrito(idProducto, cantidad) {
   return guardarCarrito(carrito);
 }
 
+/**
+ * Elimina un servicio de la selección persistida.
+ * @param {string} idProducto - Identificador del servicio.
+ * @returns {Array<{id:string, quantity:number}>} Carrito actualizado.
+ */
 export function eliminarDelCarrito(idProducto) {
   return guardarCarrito(leerCarrito().filter(articulo => articulo.id !== idProducto));
 }
 
+/**
+ * Vacía completamente la selección persistida.
+ * @returns {Array<{id:string, quantity:number}>} Carrito vacío.
+ */
 export function vaciarCarrito() {
   return guardarCarrito([]);
 }
 
+/**
+ * Cuenta la suma de cantidades solicitadas en el carrito.
+ * @returns {number} Total de unidades seleccionadas.
+ */
 export function contarArticulosCarrito() {
   return leerCarrito().reduce((total, articulo) => total + articulo.quantity, 0);
 }
 
+/**
+ * Calcula disponibilidad y subtotal de una selección conocida.
+ * @param {Array<Object>} productos - Catálogo completo cargado.
+ * @param {Array<{id:string, quantity:number}>} carrito - Selección a calcular.
+ * @returns {{subtotalConfigurado:number, tieneElementosSinPrecio:boolean, cantidadArticulos:number, idsDesconocidos:string[]}} Resumen de la selección.
+ */
 export function calcularCarrito(productos, carrito) {
   const porId = new Map(productos.map(producto => [producto.id, producto]));
   return carrito.reduce((resumen, articulo) => {
